@@ -1,3 +1,5 @@
+BACKUP YOUR boot.img BEFORE FOLLOW THE GUIDE!!!! I'MMA BLAME YOU IF YOU DON'T!!!!
+
 Steps to flash MoonWake kernel by patching your own boot image on hyperos (Using Orange Fox):
 
 **Warning!**
