@@ -1,3 +1,5 @@
+BACKUP YOUR boot.img BEFORE FOLLOW THE GUIDE!!!! I'MMA BLAME YOU IF YOU DON'T!!!!
+
 Step to flash MoonWake in aosp rom recovery
 
 1. [Download MoonWake to your phone](https://github.com/RainyXeon/android_kernel_xiaomi_ruby/releases/latest)
