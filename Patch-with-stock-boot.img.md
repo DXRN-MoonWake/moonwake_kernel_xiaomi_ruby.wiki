@@ -18,3 +18,6 @@ This guide with teach you how to patch your stock boot.img with MoonWake kernel 
 - In powershell, type `./magiskboot repack boot.img`
 - The output file is `new-boot.img`
 - After that, you can reboot your device to fastboot and use `fastboot flash boot new-boot.img`
+
+## Video
+<https://www.youtube.com/watch?v=PqicUUlMfek>
