@@ -10,6 +10,7 @@ Well currently, `MoonWakeX` will include these features:
 
 # Okay sounds cool, what about the warning?
 
+- Only `ksun` build because I frequently use that
 - You have to know how to flash the build
 - Your device doesn't use `ln8000` charge driver
 - Your device is running AOSP Custom ROM (Mod or Stock AOSP, Port ROM will cause bootloop)
