@@ -1,6 +1,6 @@
 **BACKUP YOUR boot.img BEFORE FOLLOW THE GUIDE!!!! I'MMA BLAME YOU IF YOU DON'T!!!!**
 
-This guide with teach you how to patch your stock boot.img with MoonWake kernel (ruby only) suing magiskboot
+This guide with teach you how to patch your stock boot.img with MoonWake kernel (ruby only) using magiskboot
 
 ## Prepares
 - Your stock `boot.img`
