@@ -5,6 +5,7 @@ Steps to flash MoonWake kernel by patching your own boot image on hyperos (Using
 **Warning!**
 **You must only flash the kernel after the device setup is complete.**
 **If you flash it before setup, you will not be able to continue the initial configuration**
+**ONLY USE HyperMoon KERNEL FOR MIUI/HyperOS**
 
 1. [Download HyperMoon to your phone](https://github.com/DXRN-MoonWake/hypermoon_kernel_xiaomi_ruby/releases/latest)
 2. Download OrangeFox
