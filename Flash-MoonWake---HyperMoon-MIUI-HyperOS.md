@@ -5,16 +5,18 @@ Steps to flash MoonWake kernel by patching your own boot image on hyperos (Using
 **Warning!**
 **You must only flash the kernel after the device setup is complete.**
 **If you flash it before setup, you will not be able to continue the initial configuration**
-**ONLY USE HyperMoon KERNEL FOR MIUI/HyperOS**
 
 1. [Download HyperMoon to your phone](https://github.com/DXRN-MoonWake/hypermoon_kernel_xiaomi_ruby/releases/latest)
-2. Download OrangeFox
-     - [Android 13 / 14](https://t.me/ruby_updates/316)
-     - [Android 15](https://t.me/ruby_updates/317)
-3. Reboot to fastboot adb reboot fastboot
-4. Flash OrangeFox fastboot flash boot boot.img (Replace boot.img with where your OrangeFox recovery is located on the computer. For example, `C:\Users\Name\Downloads\boot.img`)
+2. [Download OrangeFox](https://github.com/mino-ali/OrangeFox_device_xiaomi_ruby/releases/latest)
+3. Reboot to fastboot `adb reboot fastboot`
+4. Flash OrangeFox `fastboot flash boot boot.img` (Replace boot.img with where your OrangeFox recovery is located on the computer. For example, `C:\Users\Name\Downloads\boot.img`)
 5. Reboot to recovery
-6. Click on files section in the bottom
-7. Find the MoonWake file in the directory or where you saved the file and click on that
-8. Swipe to install
-9. After its complete reboot
+6. Go to menu
+7. Click flash current OrangeFox
+8. Swipe to confirm
+9. Reboot to recovery again
+10. Go to menu
+11. Click ADB & Sideload
+12. Flash MoonWake, `adb sideload moonwake.zip` (Replace moonwake.zip with where your MoonWake kernel is located on the computer. For example, `C:\Users\Name\Downloads\moonwake.zip`)
+13. After its complete reboot to system
+14. Enjoy!
